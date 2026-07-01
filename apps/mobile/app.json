@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "KariyerAI",
+    "slug": "kariyer-ai",
+    "scheme": "kariyerai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
